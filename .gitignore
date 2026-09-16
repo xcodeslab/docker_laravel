@@ -1,2 +1,3 @@
 # Excluir la carpeta de datos de MySQL y todos los archivos dentro de la carpeta src
 mysql_data/
+src/
